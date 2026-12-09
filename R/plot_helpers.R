@@ -28,9 +28,15 @@ theme_chart <- theme_minimal(base_size = 12) +
     plot.margin       = margin(14, 18, 10, 14)
   )
 
+# Writes `file` (PNG) and, next to it, the same chart as SVG. The SVG keeps every label as a
+# <text> element (svglite, not the cairo svg device, which turns glyphs into paths), so it can be
+# translated by editing the text; fix_text_size = FALSE leaves each label its natural width
+# instead of stretching a translation to the original's.
 save_chart <- function(g, file, width = 10, height = 6) {
   dir.create(dirname(file), showWarnings = FALSE, recursive = TRUE)
   ggsave(file, g, width = width, height = height, dpi = 150, bg = surface, device = png, type = "cairo")
+  ggsave(sub("\\.png$", ".svg", file), g, width = width, height = height, bg = surface,
+         device = svglite::svglite, fix_text_size = FALSE)
 }
 
 # Density of a fitted Dagum with its five quintile bands, each labelled with its

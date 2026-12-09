@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='648.00pt' height='648.00pt' viewBox='0 0 648.00 648.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FCFCFB;'/>
+<defs>
+  <clipPath id='cpMC4wMHw2NDguMDB8MC4wMHw2NDguMDA='>
+    <rect x='0.00' y='0.00' width='648.00' height='648.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHw2NDguMDA=)'>
+</g>
+<defs>
+  <clipPath id='cpMC4wMHw2NDguMDB8MjIuNzF8NjI1LjI5'>
+    <rect x='0.00' y='22.71' width='648.00' height='602.58' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MjIuNzF8NjI1LjI5)'>
+<rect x='0.00' y='22.71' width='648.00' height='602.58' style='stroke-width: 1.16; stroke: none; fill: #FCFCFB;' />
+</g>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHw2NDguMDA=)'>
+<polyline points='56.10,562.06 553.35,562.06 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='56.10,467.86 553.35,467.86 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='56.10,373.67 553.35,373.67 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='56.10,279.47 553.35,279.47 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='56.10,185.27 553.35,185.27 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='56.10,91.07 553.35,91.07 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='60.93,566.77 60.93,81.65 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='155.13,566.77 155.13,81.65 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='249.33,566.77 249.33,81.65 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='343.53,566.77 343.53,81.65 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='437.72,566.77 437.72,81.65 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<polyline points='531.92,566.77 531.92,81.65 ' style='stroke-width: 0.64; stroke: #E6E5E1; stroke-linecap: butt;' />
+<line x1='56.22' y1='566.77' x2='541.34' y2='81.65' style='stroke-width: 1.07; stroke: #52514E; stroke-dasharray: 2.85,2.85; stroke-linecap: butt;' />
+<text transform='translate(204.46,394.73) rotate(-45)' text-anchor='middle' style='font-size: 8.82px;fill: #52514E; font-family: "Arial";'>απόλυτη ισότητα</text>
+<polyline points='60.93,562.06 63.28,561.86 65.64,561.53 67.99,561.12 70.35,560.64 72.70,560.12 75.06,559.56 77.41,558.96 79.77,558.32 82.12,557.65 84.48,556.94 86.83,556.21 89.19,555.45 91.54,554.67 93.90,553.86 96.25,553.02 98.61,552.16 100.96,551.28 103.32,550.38 105.67,549.46 108.03,548.52 110.38,547.55 112.74,546.57 115.09,545.57 117.45,544.55 119.80,543.51 122.16,542.46 124.51,541.39 126.87,540.30 129.22,539.19 131.58,538.07 133.93,536.93 136.29,535.78 138.64,534.61 141.00,533.42 143.35,532.22 145.71,531.01 148.06,529.78 150.42,528.53 152.77,527.27 155.13,526.00 157.48,524.71 159.84,523.41 162.19,522.09 164.55,520.76 166.90,519.41 169.26,518.06 171.61,516.69 173.97,515.30 176.32,513.90 178.68,512.49 181.03,511.07 183.39,509.63 185.74,508.18 188.10,506.71 190.45,505.24 192.81,503.75 195.16,502.25 197.52,500.73 199.87,499.20 202.23,497.66 204.58,496.11 206.94,494.54 209.29,492.97 211.65,491.38 214.00,489.77 216.36,488.16 218.71,486.53 221.07,484.89 223.42,483.24 225.78,481.57 228.13,479.89 230.49,478.20 232.84,476.50 235.20,474.79 237.55,473.06 239.91,471.32 242.26,469.57 244.62,467.81 246.97,466.03 249.33,464.24 251.68,462.44 254.04,460.63 256.39,458.80 258.75,456.96 261.10,455.11 263.46,453.25 265.81,451.38 268.17,449.49 270.52,447.59 272.88,445.67 275.23,443.75 277.59,441.81 279.94,439.86 282.30,437.90 284.65,435.92 287.01,433.93 289.36,431.93 291.72,429.91 294.07,427.89 296.43,425.84 298.78,423.79 301.14,421.72 303.49,419.64 305.85,417.55 308.20,415.44 310.56,413.32 312.91,411.18 315.27,409.03 317.62,406.87 319.98,404.70 322.33,402.51 324.69,400.30 327.04,398.08 329.40,395.85 331.75,393.61 334.11,391.34 336.46,389.07 338.82,386.78 341.17,384.47 343.53,382.15 345.88,379.82 348.24,377.47 350.59,375.10 352.95,372.72 355.30,370.32 357.66,367.91 360.01,365.48 362.37,363.03 364.72,360.57 367.08,358.09 369.43,355.60 371.79,353.08 374.14,350.55 376.50,348.01 378.85,345.44 381.20,342.86 383.56,340.26 385.91,337.64 388.27,335.00 390.62,332.34 392.98,329.67 395.33,326.97 397.69,324.25 400.04,321.52 402.40,318.76 404.75,315.98 407.11,313.18 409.46,310.36 411.82,307.52 414.17,304.65 416.53,301.77 418.88,298.85 421.24,295.92 423.59,292.96 425.95,289.97 428.30,286.96 430.66,283.92 433.01,280.85 435.37,277.76 437.72,274.64 440.08,271.49 442.43,268.31 444.79,265.10 447.14,261.86 449.50,258.58 451.85,255.28 454.21,251.93 456.56,248.55 458.92,245.14 461.27,241.68 463.63,238.19 465.98,234.65 468.34,231.07 470.69,227.45 473.05,223.77 475.40,220.05 477.76,216.28 480.11,212.45 482.47,208.57 484.82,204.62 487.18,200.61 489.53,196.53 491.89,192.38 494.24,188.16 496.60,183.84 498.95,179.44 501.31,174.94 503.66,170.33 506.02,165.60 508.37,160.73 510.73,155.72 513.08,150.54 515.44,145.16 517.79,139.55 520.15,133.65 522.50,127.39 524.86,120.65 527.21,113.22 529.57,104.56 531.92,91.07 ' style='stroke-width: 1.92; stroke: #2A78D6; stroke-linecap: butt;' />
+<circle cx='60.93' cy='562.06' r='3.13' style='stroke-width: 1.13; stroke: #0B0B0B; fill: #FCFCFB;' />
+<circle cx='155.13' cy='526.23' r='3.13' style='stroke-width: 1.13; stroke: #0B0B0B; fill: #FCFCFB;' />
+<circle cx='249.33' cy='464.00' r='3.13' style='stroke-width: 1.13; stroke: #0B0B0B; fill: #FCFCFB;' />
+<circle cx='343.53' cy='381.49' r='3.13' style='stroke-width: 1.13; stroke: #0B0B0B; fill: #FCFCFB;' />
+<circle cx='437.72' cy='276.35' r='3.13' style='stroke-width: 1.13; stroke: #0B0B0B; fill: #FCFCFB;' />
+<circle cx='531.92' cy='91.07' r='3.13' style='stroke-width: 1.13; stroke: #0B0B0B; fill: #FCFCFB;' />
+<line x1='343.53' y1='562.06' x2='343.53' y2='381.67' style='stroke-width: 2.35; stroke: #EB6834; stroke-linecap: butt;' />
+<text x='336.46' y='464.74' text-anchor='end' style='font-size: 9.10px;fill: #0B0B0B; font-family: "Arial";'>το φτωχότερο 60%</text>
+<text x='336.46' y='475.12' text-anchor='end' style='font-size: 9.10px;fill: #0B0B0B; font-family: "Arial";'>έχει το 38,3%</text>
+<text x='336.46' y='485.50' text-anchor='end' style='font-size: 9.10px;fill: #0B0B0B; font-family: "Arial";'>του εισοδήματος</text>
+<line x1='437.72' y1='274.64' x2='531.92' y2='274.64' style='stroke-width: 0.85; stroke: #52514E; stroke-dasharray: 2.28,2.28; stroke-linecap: butt;' />
+<line x1='531.92' y1='274.64' x2='531.92' y2='91.07' style='stroke-width: 2.35; stroke: #EB6834; stroke-linecap: butt;' />
+<text x='543.70' y='175.73' style='font-size: 9.10px;fill: #0B0B0B; font-family: "Arial";'>το πλουσιότερο</text>
+<text x='543.70' y='186.11' style='font-size: 9.10px;fill: #0B0B0B; font-family: "Arial";'>20% έχει</text>
+<text x='543.70' y='196.49' style='font-size: 9.10px;fill: #0B0B0B; font-family: "Arial";'>το 39,3%</text>
+<line x1='60.93' y1='326.57' x2='395.67' y2='326.57' style='stroke-width: 0.85; stroke: #52514E; stroke-dasharray: 2.28,2.28; stroke-linecap: butt;' />
+<circle cx='395.67' cy='326.57' r='2.95' style='stroke-width: 0.77; stroke: #2A78D6; fill: #2A78D6;' />
+<text x='70.35' y='310.78' style='font-size: 8.82px;fill: #0B0B0B; font-family: "Arial";'>το μισό εισόδημα της χώρας:</text>
+<text x='70.35' y='320.84' style='font-size: 8.82px;fill: #0B0B0B; font-family: "Arial";'>φτωχότερο 71% | πλουσιότερο 29%</text>
+<text x='50.72' y='565.50' text-anchor='end' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>0%</text>
+<text x='50.72' y='471.30' text-anchor='end' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>20%</text>
+<text x='50.72' y='377.10' text-anchor='end' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>40%</text>
+<text x='50.72' y='282.90' text-anchor='end' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>60%</text>
+<text x='50.72' y='188.70' text-anchor='end' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>80%</text>
+<text x='50.72' y='94.50' text-anchor='end' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>100%</text>
+<text x='60.93' y='579.02' text-anchor='middle' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>0%</text>
+<text x='155.13' y='579.02' text-anchor='middle' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>20%</text>
+<text x='249.33' y='579.02' text-anchor='middle' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>40%</text>
+<text x='343.53' y='579.02' text-anchor='middle' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>60%</text>
+<text x='437.72' y='579.02' text-anchor='middle' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>80%</text>
+<text x='531.92' y='579.02' text-anchor='middle' style='font-size: 9.60px;fill: #52514E; font-family: "Arial";'>100%</text>
+<text x='304.73' y='591.19' text-anchor='middle' style='font-size: 10.00px;fill: #52514E; font-family: "Arial";'>Ποσοστό πληθυσμού (από τον φτωχότερο)</text>
+<text transform='translate(21.11,324.21) rotate(-90)' text-anchor='middle' style='font-size: 10.00px;fill: #52514E; font-family: "Arial";'>Μερίδιο συνολικού εισοδήματος</text>
+<text x='13.95' y='62.77' style='font-size: 10.00px;fill: #52514E; font-family: "Arial";'>Καμπύλη Lorenz: μερίδιο του συνολικού εισοδήματος που έχει το φτωχότερο x% του πληθυσμού.</text>
+<text x='13.95' y='73.57' style='font-size: 10.00px;fill: #52514E; font-family: "Arial";'>Όσο πιο κάτω από τη διαγώνιο, τόσο πιο άνισο το εισόδημα. Οι κύκλοι είναι τα στοιχεία της ΕΛΣΤΑΤ.</text>
+<text x='13.95' y='46.68' style='font-size: 14.00px; font-weight: bold;fill: #0B0B0B; font-family: "Arial";'>Πόσο συγκεντρωμένο είναι το εισόδημα στην Ελλάδα, 2024</text>
+<text x='13.95' y='605.00' style='font-size: 8.00px;fill: #52514E; font-family: "Arial";'>Πηγή: ΕΛΣΤΑΤ, SILC 2025 (εισοδήματα 2024). Ισοδύναμο διαθέσιμο εισόδημα.</text>
+<text x='13.95' y='613.64' style='font-size: 8.00px;fill: #52514E; font-family: "Arial";'>Γραμμή: κατανομή Dagum. Οι κάθετες μπάρες είναι μερίδια της ΕΛΣΤΑΤ.</text>
+</g>
+</g>
+</svg>

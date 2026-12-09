@@ -45,7 +45,7 @@ just           # list all recipes
 The rendered article (`article/*.html`) and the HTML notes (`doc/*.html`) are not committed; `just all`
 recreates them.
 
-Requirements: R (≥ 4.3) with `ggplot2`, `knitr`, `rmarkdown` and `jsonlite`; [Quarto](https://quarto.org);
+Requirements: R (≥ 4.3) with `ggplot2`, `svglite`, `knitr`, `rmarkdown` and `jsonlite`; [Quarto](https://quarto.org);
 [just](https://github.com/casey/just).
 
 ## Reproducibility rule

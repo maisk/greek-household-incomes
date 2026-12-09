@@ -4,7 +4,7 @@
 # Pipeline:
 #   fetch    Eurostat API           -> data/eurostat/*.csv, data/eurostat/eu/*.csv (network)
 #   derive   data/                  -> data/derived/*.csv
-#   plots    data/                  -> figures/*.png
+#   plots    data/                  -> figures/*.png, figures/*.svg
 #   docs     data/derived/, figures -> doc/*.md, doc/*.html            (quarto render)
 #   articles data/derived/, figures -> article/*.html                  (quarto render)
 #

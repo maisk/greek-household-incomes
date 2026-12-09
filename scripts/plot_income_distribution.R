@@ -98,8 +98,7 @@ g1 <- ggplot() +
        caption = source_note) +
   theme_chart + theme(panel.grid.major.x = element_blank(), panel.grid.major.y = element_blank())
 
-ggsave(sprintf("figures/dagum_density_%d.png", year), g1, width = 10, height = 6, dpi = 150,
-       bg = surface, device = png, type = "cairo")
+save_chart(g1, sprintf("figures/dagum_density_%d.png", year))
 
 # ---- 2. Fit check: fitted CDF vs observed cut-off points --------------------
 
@@ -133,7 +132,6 @@ g2 <- ggplot() +
                       legend.text = element_text(colour = ink_2, size = 9),
                       panel.grid.major.x = element_line(colour = grid_col, linewidth = 0.3))
 
-ggsave(sprintf("figures/dagum_fit_%d.png", year), g2, width = 10, height = 6, dpi = 150,
-       bg = surface, device = png, type = "cairo")
+save_chart(g2, sprintf("figures/dagum_fit_%d.png", year))
 
 message("wrote figures/dagum_density_", year, ".png and figures/dagum_fit_", year, ".png")
